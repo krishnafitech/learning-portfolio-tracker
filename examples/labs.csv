@@ -1,0 +1,11 @@
+lab_id,title,level
+lab01,Read a CSV of expenses,beginner
+lab02,Monthly totals with a dictionary,beginner
+lab03,Budget versus actual variance,beginner
+lab04,Write a small command line tool,beginner
+lab05,Validate a trial balance file,intermediate
+lab06,Rolling forecast from history,intermediate
+lab07,Unit tests for finance logic,intermediate
+lab08,Monte Carlo cash range,advanced
+lab09,Logistic model from scratch,advanced
+lab10,Package and publish a tool,advanced
