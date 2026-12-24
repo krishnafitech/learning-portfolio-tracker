@@ -1,0 +1,17 @@
+learner_id,lab_id,completed_date,repo_url
+L001,lab01,2026-01-12,https://github.com/example-learner/l001-lab01
+L001,lab02,2026-01-20,https://github.com/example-learner/l001-lab02
+L001,lab03,2026-02-03,https://github.com/example-learner/l001-lab03
+L001,lab04,2026-02-18,https://github.com/example-learner/l001-lab04
+L001,lab05,2026-03-09,https://github.com/example-learner/l001-lab05
+L001,lab07,2026-04-01,https://github.com/example-learner/l001-lab07
+L002,lab01,2026-02-02,https://github.com/example-learner/l002-lab01
+L002,lab02,2026-02-15,https://github.com/example-learner/l002-lab02
+L002,lab02,2026-02-16,https://github.com/example-learner/l002-lab02
+L002,lab03,2026-31-03,https://github.com/example-learner/l002-lab03
+L003,lab01,2026-03-01,https://github.com/example-learner/l003-lab01
+L003,lab12,2026-03-05,https://github.com/example-learner/l003-lab12
+L003,lab02,2026-03-10,http://github.com/example-learner/l003-lab02
+L003,lab03,2026-03-20,https://github.com/example-learner
+L004,lab01,2026-05-04,https://github.com/example-learner/l004-lab01
+L004,lab02,2026-09-01,https://github.com/example-learner/l004-lab02
